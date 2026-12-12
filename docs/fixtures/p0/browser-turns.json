@@ -1,0 +1,322 @@
+[
+  {
+    "turn": 1,
+    "responseCount": 1,
+    "promptBytes": 0,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":1,\"requestId\":\"p0-01\",\"actionCount\":1,\"actions\":[{\"op\":\"reply_question\",\"marker\":\"P0_GEMINI_ORCA_OK\"}]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":1,\"requestId\":\"p0-01\",\"actionCount\":1,\"actions\":[{\"op\":\"reply_question\",\"marker\":\"P0_GEMINI_ORCA_OK\"}]}\nEND-ENVELOPE p0-01 UNCOMPUTABLEWant to proceed to turn 2 of the P0 integration test?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "b9c258ebed60",
+    "checksumValid": false
+  },
+  {
+    "turn": 2,
+    "responseCount": 2,
+    "promptBytes": 429,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":2,\"requestId\":\"p0-02\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":2,\"requestId\":\"p0-02\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-02 4f53cda18c2bWant to proceed to turn 3 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 3,
+    "responseCount": 3,
+    "promptBytes": 429,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":3,\"requestId\":\"p0-03\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":3,\"requestId\":\"p0-03\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-03 4f53cda18c2bWant to proceed to turn 4 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 4,
+    "responseCount": 4,
+    "promptBytes": 429,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":4,\"requestId\":\"p0-04\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":4,\"requestId\":\"p0-04\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-04 4f53cda18c2bWant to proceed to turn 5 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 5,
+    "responseCount": 5,
+    "promptBytes": 429,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":5,\"requestId\":\"p0-05\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":5,\"requestId\":\"p0-05\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-05 4f53cda18c2bWant to proceed to turn 6 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 6,
+    "responseCount": 6,
+    "promptBytes": 793,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":6,\"requestId\":\"p0-06\",\"actionCount\":1,\"actions\":[{\"op\":\"finish\",\"summary\":\"P0_GEMINI_ORCA_OK; repository readable; no files changed\"}]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":6,\"requestId\":\"p0-06\",\"actionCount\":1,\"actions\":[{\"op\":\"finish\",\"summary\":\"P0_GEMINI_ORCA_OK; repository readable; no files changed\"}]}\nEND-ENVELOPE p0-06 UNCOMPUTABLEWant to proceed to turn 7 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "bababa61948e",
+    "checksumValid": false
+  },
+  {
+    "turn": 7,
+    "responseCount": 7,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":7,\"requestId\":\"p0-07\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":7,\"requestId\":\"p0-07\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-07 4f53cda18c2bWant to proceed to turn 8 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 8,
+    "responseCount": 8,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":8,\"requestId\":\"p0-08\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":8,\"requestId\":\"p0-08\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-08 4f53cda18c2bWant to proceed to turn 9 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 9,
+    "responseCount": 9,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":9,\"requestId\":\"p0-09\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":9,\"requestId\":\"p0-09\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-09 4f53cda18c2bWant to proceed to turn 10 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 10,
+    "responseCount": 10,
+    "promptBytes": 450,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":10,\"requestId\":\"p0-10\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":10,\"requestId\":\"p0-10\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-10 4f53cda18c2bWant to proceed to turn 11 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 11,
+    "responseCount": 11,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":11,\"requestId\":\"p0-11\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":11,\"requestId\":\"p0-11\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-11 4f53cda18c2bWant to proceed to turn 12 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 12,
+    "responseCount": 12,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":12,\"requestId\":\"p0-12\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":12,\"requestId\":\"p0-12\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-12 4f53cda18c2bWant to proceed to turn 13 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 13,
+    "responseCount": 13,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":13,\"requestId\":\"p0-13\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":13,\"requestId\":\"p0-13\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-13 4f53cda18c2bWant to proceed to turn 14 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 14,
+    "responseCount": 14,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":14,\"requestId\":\"p0-14\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":14,\"requestId\":\"p0-14\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-14 4f53cda18c2bWant to proceed to turn 15 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 15,
+    "responseCount": 15,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":15,\"requestId\":\"p0-15\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":15,\"requestId\":\"p0-15\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-15 4f53cda18c2bWant to proceed to turn 16 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 16,
+    "responseCount": 16,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":16,\"requestId\":\"p0-16\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":16,\"requestId\":\"p0-16\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-16 4f53cda18c2bWant to proceed to turn 17 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 17,
+    "responseCount": 17,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":17,\"requestId\":\"p0-17\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":17,\"requestId\":\"p0-17\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-17 4f53cda18c2bWant to proceed to turn 18 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 18,
+    "responseCount": 18,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":18,\"requestId\":\"p0-18\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":18,\"requestId\":\"p0-18\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-18 4f53cda18c2bWant to proceed to turn 19 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 19,
+    "responseCount": 19,
+    "promptBytes": 449,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":19,\"requestId\":\"p0-19\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":19,\"requestId\":\"p0-19\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-19 4f53cda18c2bWant to proceed to turn 20 of the P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  },
+  {
+    "turn": 20,
+    "responseCount": 20,
+    "promptBytes": 12288,
+    "response": {
+      "code": [
+        "{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":20,\"requestId\":\"p0-20\",\"actionCount\":0,\"actions\":[]}\n"
+      ],
+      "text": "JSON{\"protocolVersion\":1,\"sessionId\":\"p0-gemini-orca\",\"turnId\":20,\"requestId\":\"p0-20\",\"actionCount\":0,\"actions\":[]}\nEND-ENVELOPE p0-20 4f53cda18c2bWant to review the summary of the 20-turn P0 transport measurement?Yes"
+    },
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "expectedHash": "4f53cda18c2b",
+    "checksumValid": true
+  }
+]

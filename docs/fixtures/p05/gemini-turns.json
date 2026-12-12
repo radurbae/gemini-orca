@@ -1,0 +1,222 @@
+[
+  {
+    "turn": 1,
+    "responseCount": 1,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 2,
+    "responseCount": 2,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 3,
+    "responseCount": 3,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 4,
+    "responseCount": 4,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 5,
+    "responseCount": 5,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 6,
+    "responseCount": 6,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 7,
+    "responseCount": 7,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 8,
+    "responseCount": 8,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 9,
+    "responseCount": 9,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 10,
+    "responseCount": 10,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 11,
+    "responseCount": 11,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 12,
+    "responseCount": 12,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 13,
+    "responseCount": 13,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 14,
+    "responseCount": 14,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 15,
+    "responseCount": 15,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 16,
+    "responseCount": 16,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 17,
+    "responseCount": 17,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 18,
+    "responseCount": 18,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 19,
+    "responseCount": 19,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  },
+  {
+    "turn": 20,
+    "responseCount": 20,
+    "promptBytes": 0,
+    "actionsExecuted": 0,
+    "jsonValid": true,
+    "turnMatches": true,
+    "actionCountMatches": true,
+    "localHashMatches": true,
+    "sentinelMatches": true
+  }
+]

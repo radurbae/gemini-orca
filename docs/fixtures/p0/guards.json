@@ -1,0 +1,42 @@
+{
+  "urlMismatch": {
+    "exitCode": 1,
+    "error": {
+      "code": "browser_expected_url_mismatch",
+      "message": "Browser page bd32d91f-8967-462d-863c-3ddb025f6e69 is at https://gemini.google.com/app/79fba95a1a321360, not the expected https://gemini.google.com/app. The command did not run.",
+      "data": {
+        "expectedUrl": "https://gemini.google.com/app",
+        "actualUrl": "https://gemini.google.com/app/79fba95a1a321360",
+        "browserPageId": "bd32d91f-8967-462d-863c-3ddb025f6e69",
+        "mayHaveStarted": false
+      }
+    },
+    "composerUnchanged": true
+  },
+  "userDraft": {
+    "refused": true,
+    "draftPreserved": true,
+    "responseCountUnchanged": true
+  },
+  "composerDraftCapacity": [
+    {
+      "bytes": 16384,
+      "preserved": true,
+      "submitted": false
+    },
+    {
+      "bytes": 32768,
+      "preserved": true,
+      "submitted": false
+    },
+    {
+      "bytes": 65536,
+      "preserved": true,
+      "submitted": false
+    }
+  ],
+  "backgroundTab": {
+    "visibility": "visible",
+    "hidden": false
+  }
+}

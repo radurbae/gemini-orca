@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "result": {
+    "runId": "run_511c811bc31f",
+    "objective": "P0 Gemini Web integration feasibility: one read-only worker and question/reply probe"
+  }
+}

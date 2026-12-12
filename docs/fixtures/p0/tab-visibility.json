@@ -1,0 +1,18 @@
+{
+  "tabsBeforeObservation": [
+    {
+      "browserPageId": "bd32d91f-8967-462d-863c-3ddb025f6e69",
+      "url": "https://gemini.google.com/app/79fba95a1a321360",
+      "active": false
+    },
+    {
+      "browserPageId": "cf1334f5-4b8b-4c44-874b-c9340f7a892e",
+      "url": "data:text/html,",
+      "active": true
+    }
+  ],
+  "geminiVisibility": {
+    "visibility": "visible",
+    "hidden": false
+  }
+}

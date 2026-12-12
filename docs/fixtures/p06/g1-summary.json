@@ -1,0 +1,14 @@
+{
+  "turnCount": 20,
+  "countsByActionType": {
+    "ask_user": 5,
+    "create_tasks": 5,
+    "finish": 5,
+    "read_worker": 5
+  },
+  "jsonValid": 20,
+  "turnMatches": 20,
+  "requestMatches": 20,
+  "actionCountMatches": 20,
+  "actionsExecuted": 0
+}

@@ -1,0 +1,28 @@
+{
+  "runId": "run_8cde7db3e609",
+  "relayHandle": "orca_session_id:7f0559fd-1507-46f2-b1f6-c42ea0d830a9",
+  "workerA": {
+    "taskId": "task_2b67fdf33cd4",
+    "dispatchId": "ctx_5e06329c9b5c",
+    "worktree": "846e8461-d1b0-4ce0-927f-a5a0e34d4321::/Users/rads/orca/workspaces/gemini-orca/p5-worker-a",
+    "state": "succeeded",
+    "gitStatus": "clean"
+  },
+  "workerB": {
+    "taskId": "task_e1894e9485c5",
+    "dispatchId": "ctx_29f4aca991dc",
+    "worktree": "846e8461-d1b0-4ce0-927f-a5a0e34d4321::/Users/rads/orca/workspaces/gemini-orca/p5-worker-b",
+    "state": "succeeded",
+    "gitStatus": "clean"
+  },
+  "dependent": {
+    "taskId": "task_b699f842c091",
+    "dispatchId": "ctx_85f82810a317",
+    "worktree": "846e8461-d1b0-4ce0-927f-a5a0e34d4321::/Users/rads/orca/workspaces/gemini-orca/p5-dependent-review",
+    "dependencies": [
+      "task_2b67fdf33cd4",
+      "task_e1894e9485c5"
+    ],
+    "state": "succeeded"
+  }
+}

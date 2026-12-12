@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "result": {
+    "dispatchId": "ctx_unknown",
+    "outcome": "outcome_unknown",
+    "recovery": "follow-returned-recovery-instruction",
+    "freshIdentityForbidden": true
+  }
+}
