@@ -57,7 +57,13 @@ export async function reconcileRun(
   maxLaunches: number,
 ): Promise<ReconcileResult> {
   const run = await orca.runShow(runId);
+  if (!run.ok) {
+    throw new Error(run.error?.message ?? "Orca run-show failed");
+  }
   const tasks = await orca.taskList(runId);
+  if (!tasks.ok) {
+    throw new Error(tasks.error?.message ?? "Orca task-list failed");
+  }
   const result = run.result ?? {};
   const taskRows = ((tasks.result?.tasks ?? []) as Array<Record<string, unknown>>)
     .map((task) => ({ taskId: String(task.taskId ?? task.id ?? "") }))

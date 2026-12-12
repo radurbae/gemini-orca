@@ -7,10 +7,12 @@
     "node": ">=22.12.0"
   },
   "bin": {
-    "gemini-orca-bridge": "dist/src/cli.js"
+    "gemini-orca-bridge": "dist/src/cli.js",
+    "gemini-orca-ui": "dist/src/ui.js"
   },
   "files": [
     "dist/src",
+    "public",
     "README.md",
     "docs/gemini-web-connector.md"
   ],
@@ -18,7 +20,8 @@
     "typecheck": "tsc --noEmit",
     "test": "npm run build && node --test dist/tests/*.test.js dist/tests/e2e/*.test.js",
     "build": "tsc",
-    "bridge": "node dist/src/cli.js"
+    "bridge": "node dist/src/cli.js",
+    "ui": "npm run build && node dist/src/ui.js"
   },
   "devDependencies": {
     "@types/node": "22.15.30",

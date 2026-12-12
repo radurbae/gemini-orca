@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Gemini–Orca | Local Console</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="/" aria-label="Gemini–Orca Local Console">Gemini <span>/</span> Orca</a>
+      <p class="local-label">Berjalan di komputer ini</p>
+    </header>
+
+    <main class="layout">
+      <section class="setup-panel" aria-labelledby="setup-title">
+        <div class="section-heading">
+          <p class="eyebrow">Koneksi</p>
+          <h1 id="setup-title">Hubungkan Run</h1>
+          <p class="intro">Buka worktree dan Gemini di Orca, lalu deteksi konteks untuk mengisi project, Run, dan tab secara otomatis.</p>
+        </div>
+
+        <button id="connect-current" class="button button-primary full-width" type="button">Deteksi konteks Orca</button>
+        <p id="context-summary" class="context-summary" aria-live="polite">Koneksi hanya membaca konteks saat ini. Tidak ada task atau worker yang dimulai.</p>
+        <button id="confirm-context" class="button button-secondary full-width" type="button" hidden>Muat status kandidat Run</button>
+
+        <details class="manual-config">
+          <summary>Atur koneksi secara manual</summary>
+          <form id="config-form">
+            <label for="repository">Path repository terdaftar</label>
+            <input id="repository" name="repository" type="text" placeholder="/path/absolut/ke/repository" autocomplete="off" required>
+
+            <label for="journal-dir">Path journal bersama</label>
+            <input id="journal-dir" name="journalDir" type="text" placeholder="/path/absolut/ke/bridge-state" autocomplete="off" required>
+
+            <label for="run-id">Run ID</label>
+            <input id="run-id" name="runId" type="text" placeholder="run_..." autocomplete="off" required>
+
+            <label for="relay-handle">Handle koordinator</label>
+            <input id="relay-handle" name="relayHandle" type="password" placeholder="orca_session_id:..." autocomplete="off">
+            <p class="field-note">Diperlukan untuk mengirim turn, tidak disimpan di server atau browser storage.</p>
+
+            <div class="tab-row">
+              <label for="gemini-tab">Tab Gemini</label>
+              <button id="refresh-tabs" class="button button-secondary" type="button">Cari tab</button>
+            </div>
+            <select id="gemini-tab" name="geminiTab">
+              <option value="">Pilih tab Gemini</option>
+            </select>
+            <p id="tab-detail" class="field-note" aria-live="polite">Belum ada tab yang dipilih.</p>
+
+            <button id="load-status" class="button button-secondary full-width" type="submit">Muat status Run</button>
+          </form>
+        </details>
+
+        <aside class="safety-note">
+          <h2>Worker tidak aktif secara default</h2>
+          <p>Orca belum membatasi shell, akses file, atau push untuk worker. Jangan aktifkan worker pada repository produksi.</p>
+        </aside>
+      </section>
+
+      <section class="workspace" aria-labelledby="workspace-title">
+        <div class="workspace-heading">
+          <div>
+            <p class="eyebrow">Run aktif</p>
+            <h2 id="workspace-title">Status dan instruksi</h2>
+          </div>
+          <button id="refresh-status" class="button button-secondary" type="button" disabled>Perbarui status</button>
+        </div>
+
+        <div id="empty-state" class="empty-state">
+          <h3>Belum ada Run terhubung</h3>
+          <p>Deteksi konteks Orca atau atur koneksi manual untuk melihat keadaan Run dan mengirim instruksi.</p>
+        </div>
+
+        <div id="run-state" class="run-state" hidden>
+          <div class="state-header">
+            <div>
+              <p class="eyebrow">Keadaan saat ini</p>
+              <h3 id="state-name">Menunggu</h3>
+            </div>
+            <span id="state-label" class="state-label">Belum dimuat</span>
+          </div>
+          <dl class="run-details">
+            <div><dt>Run</dt><dd id="detail-run">-</dd></div>
+            <div><dt>Giliran</dt><dd id="detail-turn">-</dd></div>
+            <div><dt>Worker diluncurkan</dt><dd id="detail-launches">-</dd></div>
+            <div><dt>Wake-up relay</dt><dd id="detail-wakeups">-</dd></div>
+          </dl>
+
+          <div class="run-actions" aria-label="Aksi Run">
+            <button id="reconcile" class="button button-secondary" type="button">Sinkronkan dengan Orca</button>
+            <button id="pause" class="button button-secondary" type="button">Jeda Run</button>
+            <button id="resume" class="button button-secondary" type="button">Lanjutkan Run</button>
+          </div>
+
+          <form id="turn-form" class="turn-form">
+            <label for="prompt">Instruksi untuk Gemini</label>
+            <textarea id="prompt" name="prompt" rows="7" maxlength="12288" placeholder="Tulis tujuan yang ingin dikerjakan Gemini..." required></textarea>
+            <label class="worker-option" for="allow-worker-start">
+              <input id="allow-worker-start" type="checkbox">
+              <span>Izinkan pembuatan task dan worker untuk Run fixture yang dapat dibuang saja</span>
+            </label>
+            <p class="field-note">Turn dan request ID berikutnya dibuat otomatis dari journal lokal.</p>
+            <p class="field-note">Kirim hanya aktif setelah Run dimuat, handle diisi, dan tab Gemini dipilih.</p>
+            <button id="send-turn" class="button button-primary" type="submit">Kirim instruksi</button>
+          </form>
+        </div>
+
+        <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+        <section id="result-panel" class="result-panel" aria-labelledby="result-title" hidden>
+          <h3 id="result-title">Hasil perintah terakhir</h3>
+          <pre id="result-output"></pre>
+        </section>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Bridge lokal, bukan integrasi resmi Google. Keamanan worker tetap mengikuti izin yang diberlakukan Orca.</p>
+    </footer>
+  </body>
+</html>
