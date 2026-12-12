@@ -39,6 +39,28 @@ npm run bridge -- --help
 
 `npm test` builds the TypeScript files before running the tests. The browser and Orca CLI tests use fakes; they do not start a live worker.
 
+## Use the local web interface
+
+Start the local console from the Orca worktree you want to use. From this checkout:
+
+```sh
+npm run ui
+```
+
+For a linked installation, run `gemini-orca-ui` from the target worktree.
+
+Open the `http://127.0.0.1:4173` address printed by the command. The UI binds to loopback only. Set `ORCA_BRIDGE_UI_PORT` to choose another port, and use `ORCA_CLI_COMMAND` or `ORCA_ENVIRONMENT` as with the CLI.
+
+Open Gemini Web in Orca, then choose **Deteksi konteks Orca**. The UI reads the current worktree, finds its registered repository through Git's common directory, checks the Run bound to the current Orca context, and lists active Gemini tabs. It only reads state; it does not create or bind a Run. Review the project and Run objective before choosing **Muat status kandidat Run**. If Orca cannot identify a current Run or registered repository, expand **Atur koneksi secara manual** and enter an existing Run ID or absolute repository path. The default journal directory is `.orca-bridge` under the worktree where the UI was started.
+
+If `ORCA_COORDINATOR_HANDLE` contains a valid coordinator handle when the server starts, the UI uses it without showing or storing it in the page. Otherwise enter the handle under **Atur koneksi secara manual**. Then write the instruction in the UI and send it to Gemini Web. The UI can also reconcile status and pause or resume the Run. Request IDs and the next turn number are generated from the local journal.
+
+When entered manually, the coordinator handle is held only in the open page and is not written to server-side files or browser storage. Other connection fields are kept in browser local storage on this machine. Task creation and worker start remain disabled unless explicitly enabled in the form. That option is only for disposable test Runs and does not sandbox workers; production use remains blocked by the Orca permission limits described below.
+
+The UI is a local operator surface, not an authentication boundary. Keep it on the machine that runs Orca and do not proxy or expose the port to a network.
+
+Visual direction: utilitarian light, ENERGY 1 / RHYTHM 1 / MOTION 1. The setup and Run panels separate configuration from the active decision, then stack on narrow screens. A restrained green accent marks actions, system typography avoids external font loading, and motion stays in brief interaction feedback.
+
 ## Send a turn
 
 Run the command from the Orca worktree that can access the Gemini tab. Provide a prompt on standard input, the existing Run ID, coordinator handle, Gemini page ID and exact URL, a unique request ID, and a positive turn number. `--session-id` is optional when the coordinator handle already identifies the session.
@@ -97,9 +119,10 @@ npm link
 # In a registered target repository
 npm link gemini-orca-workers
 gemini-orca-bridge --help
+gemini-orca-ui
 ```
 
-Run the bridge from the worktree that owns the Gemini tab. Pass the target repository using its absolute path and use one shared absolute journal path for every turn and management command. The target must already be registered in the same Orca environment. Local linking does not install or configure Orca for another machine.
+Run the UI from the target worktree to detect its registered repository automatically. Run the bridge from the worktree that owns the Gemini tab. Pass the target repository using its absolute path and use one shared absolute journal path for every turn and management command. The target must already be registered in the same Orca environment. Local linking does not install or configure Orca for another machine.
 
 ## Safety and current limits
 
