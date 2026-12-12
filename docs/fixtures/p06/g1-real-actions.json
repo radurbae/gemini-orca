@@ -1,0 +1,202 @@
+[
+  {
+    "turn": 1,
+    "actionType": "create_tasks",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "5fd82537affa0be34203e6bae975de03b025833c71f836f482d8cd8b9538ef9e"
+  },
+  {
+    "turn": 2,
+    "actionType": "create_tasks",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "fd7ac8d571f6e1aabd676df24774e6e2835cdeae46039f5babb7ead8b2894268"
+  },
+  {
+    "turn": 3,
+    "actionType": "create_tasks",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "ca611b434404700b537b993209f44350145429499ce529283ef4fcf0e7cf140d"
+  },
+  {
+    "turn": 4,
+    "actionType": "create_tasks",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "159e959c91a16b7b59703f1a9b4c80e6f3894ffb75add466faa8e1b59b5da9f3"
+  },
+  {
+    "turn": 5,
+    "actionType": "create_tasks",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "6d429bf7609d23557550a05a71d42c060d75e2348f1011c6222f227559238473"
+  },
+  {
+    "turn": 6,
+    "actionType": "read_worker",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "9cee3a36958c118a1005f63a9698a4053bd040fb67c1c41d4ca995e9960f9cd1"
+  },
+  {
+    "turn": 7,
+    "actionType": "read_worker",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "01f27a23c2725469fd48799fbbbc973016fdc68b1e67cbdcd431c45b1ae28495"
+  },
+  {
+    "turn": 8,
+    "actionType": "read_worker",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "f5613f6013a7f02bb5054e9497a7e0194e5f7862c6b63578f01aebad37a6b0a9"
+  },
+  {
+    "turn": 9,
+    "actionType": "read_worker",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "431b2f1d7dd832ead25698e08d82e04b8465305cb4e7eb1ca670e1e911b28f8b"
+  },
+  {
+    "turn": 10,
+    "actionType": "read_worker",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "41b89d79db60f7aa4b98f2797690d3f342c543932203d545878cd6590219c2a5"
+  },
+  {
+    "turn": 11,
+    "actionType": "ask_user",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "5c77db64ad1364f896b1f5912e0f7889b8020a8618f8026b823f14a38002f2d6"
+  },
+  {
+    "turn": 12,
+    "actionType": "ask_user",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "b94868db17c5897f3c313406be65c7e9e28dc182f2b7e6887b879bd38219a5be"
+  },
+  {
+    "turn": 13,
+    "actionType": "ask_user",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "88fea0be95d3f4341bb61b3c617b85642f4083792fd7cec99722ff04148b9dff"
+  },
+  {
+    "turn": 14,
+    "actionType": "ask_user",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "fa19d3b5d3bd7f8abefc81d589ce92c3a9cff2cd461ebbed05c27cb6a2db030b"
+  },
+  {
+    "turn": 15,
+    "actionType": "ask_user",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "48e9e75be185afd38011f6aab85a8186a3244652922a54b36ae30657e756ad48"
+  },
+  {
+    "turn": 16,
+    "actionType": "finish",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "2d5e15598ef9b8871bc35f6765f5f9aeee99f224e0642a37c1f443abda7fb472"
+  },
+  {
+    "turn": 17,
+    "actionType": "finish",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "4c3a6e6efb9b17163602656a92fbd45c6077a0bd3714179cc5716febd0b577cc"
+  },
+  {
+    "turn": 18,
+    "actionType": "finish",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "ad49a5d0197002161d72924dfc94edcea27a01f6f99f658d92d75d4306222eb5"
+  },
+  {
+    "turn": 19,
+    "actionType": "finish",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "e18872cdefbe129c8eb80e6590fc96c4008b82933923a5ef010bc43d36093a97"
+  },
+  {
+    "turn": 20,
+    "actionType": "finish",
+    "jsonValid": true,
+    "turnMatches": true,
+    "requestMatches": true,
+    "actionCountMatches": true,
+    "actionsExecuted": 0,
+    "localHashComputed": "733905cf8498bf53bc8d8bb756bed52bcd7ed9d04ab6cc486f28d4affb835b8d"
+  }
+]

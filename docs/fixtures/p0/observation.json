@@ -1,0 +1,44 @@
+{
+  "identityEnvironmentRemoved": true,
+  "runId": "run_511c811bc31f",
+  "dispatchId": "ctx_fd972e7bc35a",
+  "before": [
+    {
+      "id": "msg_2b4e0b32e8d2",
+      "type": "worker_done",
+      "handled": true
+    },
+    {
+      "id": "msg_d545c48447a8",
+      "type": "question",
+      "handled": true
+    }
+  ],
+  "after": [
+    {
+      "id": "msg_2b4e0b32e8d2",
+      "type": "worker_done",
+      "handled": true
+    },
+    {
+      "id": "msg_d545c48447a8",
+      "type": "question",
+      "handled": true
+    }
+  ],
+  "unchanged": true,
+  "tasks": {
+    "tasks": [
+      {
+        "id": "task_6bb5f4583054",
+        "status": "completed",
+        "title": "P0 read-only question/reply probe"
+      }
+    ],
+    "runId": "run_511c811bc31f"
+  },
+  "workerState": "succeeded",
+  "readSource": "transcript",
+  "unhandledMailPresent": false,
+  "limitation": "An unchanged already-handled mailbox does not prove unread delivery safety."
+}

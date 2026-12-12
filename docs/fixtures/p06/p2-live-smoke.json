@@ -1,0 +1,10 @@
+{
+  "runId": "run_2f1782316ad3",
+  "relayHandle": "orca_session_id:7f0559fd-1507-46f2-b1f6-c42ea0d830a9",
+  "taskId": "task_7851c54b7cd3",
+  "dispatchId": "ctx_04e967bf4475",
+  "worktree": "846e8461-d1b0-4ce0-927f-a5a0e34d4321::/Users/rads/orca/workspaces/gemini-orca/p2-live-smoke-new",
+  "workerState": "succeeded",
+  "taskStatus": "completed",
+  "coordinatorCrossCheck": "live"
+}

@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "error": {
+    "code": "worker_failed",
+    "message": "Worker reported a failure",
+    "data": { "dispatchId": "ctx_fixture", "stage": "execution" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "result": {
+    "runId": "run_fixture",
+    "dispatches": [
+      { "dispatchId": "ctx_fixture", "taskId": "task_fixture", "state": "ready" }
+    ],
+    "workers": [
+      { "dispatchId": "ctx_fixture", "liveness": "live" }
+    ]
+  }
+}

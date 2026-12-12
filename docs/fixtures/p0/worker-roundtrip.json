@@ -1,0 +1,25 @@
+{
+  "runId": "run_511c811bc31f",
+  "taskId": "task_6bb5f4583054",
+  "dispatchId": "ctx_fd972e7bc35a",
+  "agent": "codex",
+  "launchState": "ready",
+  "mode": "structured",
+  "questionMessageId": "msg_d545c48447a8",
+  "replyMessageId": "msg_1dae674e1dd4",
+  "completionMessageId": "msg_2b4e0b32e8d2",
+  "marker": "P0_GEMINI_ORCA_OK",
+  "outcome": "succeeded",
+  "taskStatusAfterCompletion": "completed",
+  "workerReportedFilesChanged": false,
+  "coordinator": "existing Orca chat; not a standalone bridge",
+  "replyAuthority": "manual P0 diagnostic, not execution of invalid Gemini envelope",
+  "mailboxObservation": {
+    "commands": ["task-list", "worker-show", "worker-read"],
+    "questionHandledBefore": true,
+    "questionHandledAfter": true,
+    "messagePreserved": true,
+    "unhandledMailTested": false,
+    "conclusion": "No change observed for already-delivered mail; unread-mail safety remains unproven."
+  }
+}

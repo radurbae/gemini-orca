@@ -1,0 +1,8 @@
+{
+  "conversationUrl": "https://gemini.google.com/app/3ad9ec5272f9767f",
+  "browserReload": "passed",
+  "inactiveTabCheck": "Gemini active=false with blank tab active=true",
+  "restoredActiveTab": true,
+  "backgroundThrottling": "not measured",
+  "occlusion": "not measured"
+}

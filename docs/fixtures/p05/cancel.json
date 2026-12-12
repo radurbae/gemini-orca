@@ -1,0 +1,9 @@
+{
+  "dispatchId": "ctx_7ddb5e6b756c",
+  "taskId": "task_be974e2b467f",
+  "state": "stopped",
+  "processAction": "closed_agent_terminal",
+  "alreadySettled": false,
+  "exitEvidence": "confirmed_terminal_closure",
+  "unknownExit": false
+}

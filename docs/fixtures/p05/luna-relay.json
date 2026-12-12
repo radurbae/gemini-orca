@@ -1,0 +1,11 @@
+{
+  "runId": "run_21e21f5fc156",
+  "relaySession": "orca_session_id:080a5a64-66c2-47e6-a124-7a5a9c74832c",
+  "model": "gpt-6-luna",
+  "dispatchId": "ctx_27ac444c4331",
+  "taskId": "task_d31c35a17b45",
+  "workerOutcome": "succeeded",
+  "worktree": "/Users/rads/orca/workspaces/gemini-orca/p05-luna-worker",
+  "gitStatusOutput": "",
+  "fileEdits": 0
+}

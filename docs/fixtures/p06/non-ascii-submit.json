@@ -1,0 +1,8 @@
+{
+  "payload": "P0.6-UTF8:cafe-日本語-👋",
+  "utf8Bytes": 29,
+  "submitted": true,
+  "responseCountBefore": 20,
+  "responseCountAfter": 21,
+  "conversationUrl": "https://gemini.google.com/app/3ad9ec5272f9767f"
+}

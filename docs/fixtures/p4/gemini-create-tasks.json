@@ -1,0 +1,25 @@
+{
+  "responseCount": 11,
+  "code": "{\"actionCount\":1,\"actions\":[{\"operation\":\"create_tasks\",\"tasks\":[{\"allowedFiles\":[],\"key\":\"p4-read-only\",\"spec\":\"read-only Git status check in a throwaway worktree\"}]}],\"protocolVersion\":2,\"requestId\":\"p4-01\",\"runId\":\"run_2237959f6d7b\",\"sessionId\":\"p4-gemini-orca\",\"turnId\":1}\n",
+  "text": "JSON{\"actionCount\":1,\"actions\":[{\"operation\":\"ask_user\",\"question\":\"G1 transport question 12\"}],\"protocolVersion\":2,\"requestId\":\"g1-12\",\"sessionId\":\"p06-g1-real-actions\",\"turnId\":12}\nEND-ENVELOPE g1-12 1",
+  "envelope": {
+    "actionCount": 1,
+    "actions": [
+      {
+        "operation": "create_tasks",
+        "tasks": [
+          {
+            "allowedFiles": [],
+            "key": "p4-read-only",
+            "spec": "read-only Git status check in a throwaway worktree"
+          }
+        ]
+      }
+    ],
+    "protocolVersion": 2,
+    "requestId": "p4-01",
+    "runId": "run_2237959f6d7b",
+    "sessionId": "p4-gemini-orca",
+    "turnId": 1
+  }
+}

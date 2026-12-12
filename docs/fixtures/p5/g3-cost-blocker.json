@@ -1,0 +1,9 @@
+{
+  "gate": "G3",
+  "status": "open",
+  "measurementsAvailable": false,
+  "relaySessionReportedUsage": false,
+  "providerDashboardDelta": "not accessed",
+  "wakeUpCap": "interim 40",
+  "reason": "Orca and Luna session returned no input/output token or usage percentage."
+}

@@ -1,0 +1,6 @@
+{
+  "responseCountBefore": 11,
+  "responseCountAfter": 12,
+  "code": "{\"actionCount\":1,\"actions\":[{\"operation\":\"finish\",\"summary\":\"P4 read-only worker completed; evidence git status clean.\"}],\"protocolVersion\":2,\"requestId\":\"p4-02\",\"runId\":\"run_2237959f6d7b\",\"sessionId\":\"p4-gemini-orca\",\"turnId\":2}\n",
+  "text": "finish envelope only"
+}

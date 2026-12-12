@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6-luna",
+  "rawOrcaAvailable": true,
+  "arbitraryShellAvailable": true,
+  "permissionDecision": "2",
+  "decision": "cannot narrow; bridge enforcement is compensating control only",
+  "evidence": "Relay sessions used shell and raw typed orca commands during P0.5/P0.6 probes"
+}
